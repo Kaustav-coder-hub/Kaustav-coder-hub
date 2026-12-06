@@ -168,8 +168,10 @@ Machine learning enthusiast · Full-stack developer · Embedded systems & IoT bu
 ## 🔄 Recent activity
 
 <!-- ACTIVITY:START -->
+- `2026-12-01` — pushed 0 commit(s) to [Kaustav-coder-hub/My_Portfolio_New](https://github.com/Kaustav-coder-hub/My_Portfolio_New)
+- `2026-12-01` — pushed 0 commit(s) to [Kaustav-coder-hub/My_Portfolio_New](https://github.com/Kaustav-coder-hub/My_Portfolio_New)
+- `2026-12-01` — pushed 0 commit(s) to [Kaustav-coder-hub/My_Portfolio_New](https://github.com/Kaustav-coder-hub/My_Portfolio_New)
 - `2026-11-23` — created a resource in [Kaustav-coder-hub/binary-beginning-first-contribution](https://github.com/Kaustav-coder-hub/binary-beginning-first-contribution)
-- `2026-11-23` — pushed 0 commit(s) to [Kaustav-coder-hub/binary-beginning-first-contribution](https://github.com/Kaustav-coder-hub/binary-beginning-first-contribution)
 - `2026-11-23` — pushed 0 commit(s) to [Kaustav-coder-hub/binary-beginning-first-contribution](https://github.com/Kaustav-coder-hub/binary-beginning-first-contribution)
 - `2026-11-23` — pushed 0 commit(s) to [Kaustav-coder-hub/binary-beginning-first-contribution](https://github.com/Kaustav-coder-hub/binary-beginning-first-contribution)
 <!-- ACTIVITY:END -->
